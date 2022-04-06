@@ -14,3 +14,13 @@ Extra functionaliteit is:
 ## Prototype testing
 Ik heb als device een IOS gekregen. Ik heb getest op een oude iPod touch. Hierbij werkte de Flexbox soms niet lekker en required werkte niet. Ook werkte de min max values niet. Dit ga ik proberen te fixen.
 
+De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om de centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werd de css prima en de styling ziet er goed uit zelf op een oudere device.
+
+###  Onderzoek naar required werkend krijgen in oudere safari browsers
+
+Ookal kan de gebruiker de website prima gebruiken zonder dat required werkt is het wel fijn al zou required werken voor mensen die de enquete antwoorden gaan bekijken. Zo voorkom je dat mensen bijvoorbeeld geen naam of studentnummer invullen wat vervelend kan zijn. 
+
+1 van de oplossingen is het gebruiken van javascript. Hiermee kan ik kijken of er bepaalde inputs niet ingevuld zijn en vervolgens geeft die een melding dat er nog velden moeten ingevuld worden.
+
+Bron: https://stackoverflow.com/questions/23261301/required-attribute-not-work-in-safari-browser
+
