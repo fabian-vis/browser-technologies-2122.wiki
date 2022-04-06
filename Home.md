@@ -24,3 +24,9 @@ Ookal kan de gebruiker de website prima gebruiken zonder dat required werkt is h
 
 Bron: https://stackoverflow.com/questions/23261301/required-attribute-not-work-in-safari-browser
 
+###  Onderzoek naar het bewaren van data bij een refresh
+
+De volgende stap bij Progressive enhancement was het opslaan van ingevulde inputvelden bij een refresh of reload.
+
+Bron: https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstorage/
+
