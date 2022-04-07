@@ -16,7 +16,7 @@ Extra functionaliteit is:
 
 
 
-## Prototype testing
+## Prototype testing (testverslag)
 Ik heb als device een IOS gekregen. Ik heb getest op een oude iPod touch. Hierbij werkte de Flexbox soms niet lekker en required werkte niet. Ook werkte de min max values niet. Dit ga ik proberen te fixen.
 
 De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om de centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werkt de css prima en de styling ziet er goed uit zelf op een oudere device.
