@@ -106,3 +106,21 @@ if (window.matchMedia("(max-width: 480px)").matches) {
 
 Bron: presentatie van Peter-Paul en https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection
 
+### Andere opmerkelijke zaken
+
+Om standaard styles van browsers weg te halen kan je gebruik maken van het volgende:
+* -moz-appearance: none;
+* appearance: none;
+
+Safari heeft soms een extra duwtje in de rug nodig met:
+* -webkit-
+
+Dit is allemaal getest in de oude browser van de iPod touch met IOS 3
+* Let werkte niet 
+* Position: absolute, fixed werkt niet
+* Gradient werkt niet
+* Font display werkt niet
+
+
+
+
