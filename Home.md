@@ -19,7 +19,7 @@ Extra functionaliteit is:
 ## Prototype testing
 Ik heb als device een IOS gekregen. Ik heb getest op een oude iPod touch. Hierbij werkte de Flexbox soms niet lekker en required werkte niet. Ook werkte de min max values niet. Dit ga ik proberen te fixen.
 
-De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om de centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werd de css prima en de styling ziet er goed uit zelf op een oudere device.
+De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om de centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werkt de css prima en de styling ziet er goed uit zelf op een oudere device.
 
 ###  Onderzoek naar required werkend krijgen in oudere safari browsers
 
@@ -35,7 +35,7 @@ De volgende stap bij Progressive enhancement was het opslaan van ingevulde input
 
 Bron: https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstorage/
 
-###  feature detection
+###  Feature detection
 
 @supports werkt niet op IOS safari dus heb ik er geen gebruik van gemaakt.
 
