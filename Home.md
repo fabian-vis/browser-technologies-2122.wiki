@@ -19,7 +19,7 @@ Extra functionaliteit is:
 ## Prototype testing (testverslag)
 Ik heb als device een IOS gekregen. Ik heb getest op een oude iPod touch. Hierbij werkte de Flexbox soms niet lekker en required werkte niet. Ook werkte de min max values niet. Dit ga ik proberen te fixen.
 
-De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om de centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werkt de css prima en de styling ziet er goed uit zelf op een oudere device.
+De flexbox werd niet helemaal ondersteund op IOS 3 dus heb ik ervoor gekozen om flexbox te vervangen met display: block. Om te centeren heb ik niet meer gebruik gemaakt van ``` align-items: center ``` maar van ``` margin 0 auto ```. voor de rest werkt de css prima en de styling ziet er goed uit zelfs op een oudere device.
 
 ###  Onderzoek naar required werkend krijgen in oudere safari browsers
 
@@ -38,4 +38,36 @@ Bron: https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstor
 ###  Feature detection
 
 @supports werkt niet op IOS safari dus heb ik er geen gebruik van gemaakt.
+
+Voorbeelden van feature support:
+
+CSS
+```css
+@supports (flex-flow: row) and (flex: 1) {
+
+  main {
+    display: flex;
+  }
+
+  main div {
+    padding-right: 4%;
+    flex: 1;
+  }
+
+  main div:last-child {
+    padding-right: 0;
+  }
+
+}
+```
+
+Javascript
+
+```js
+if (window.matchMedia("(max-width: 480px)").matches) {
+  // run JavaScript in here.
+}
+```
+
+Bron: presentatie van Peter-Paul en https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection
 
