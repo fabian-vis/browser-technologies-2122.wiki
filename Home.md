@@ -20,9 +20,11 @@
 
 ## Progressive enhancement
 
-Progressive enhancement zorgt dat de gebruikers de best mogelijke ervaring krijgt. De core functionaliteit van een website moet voor elke gebruiker beschikbaar zijn en deze kan verder "enhanced" worden door middel van het toevoegen van bijvoorbeeld CSS en Javascript.
+Progressive enhancement zorgt dat de gebruiker de best mogelijke ervaring krijgt. De core functionaliteit van een website moet voor elke gebruiker beschikbaar zijn en deze kan verder "enhanced" worden door middel van het toevoegen van bijvoorbeeld CSS en Javascript.
 
 Zie https://maggness.github.io/BT-Tim/opdracht1-BT-main/ voor een goed voorbeeld in het dagelijks leven.
+
+### Opdracht
 
 Het doel van de website is het invullen van de enquete. De core functionaliteit is dus dat de gebruiker zonder problemen de enquete kan invullen. 
 
