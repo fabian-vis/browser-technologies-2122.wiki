@@ -2,6 +2,22 @@
 
 ![IMG_8044](https://user-images.githubusercontent.com/70572501/161923433-dfce29fd-663d-4b7a-ab19-ea64c09560b6.JPG)
 
+## Vereisten voor de Enquete
+
+* Studentgegevens (naam + nummer) verplicht
+
+* Per vak
+
+* * naam
+* * docent(en)
+* * weken waarin je het vak deed
+* * beoordeling op schaal 1-10 van
+* * lesstof (hoe moeilijk is het)
+* * uitleg (hoe duidelijk is het uitgelegd)
+* * eigen inzicht (hoe goed snap je het)
+* Validatie: alles moet zijn ingevuld voordat je verder mag met het formulier. Geef duidelijke foutmeldingen.
+* Als ik de enquete niet afkrijg, wil ik later weer verder gaan met waar ik ben gebleven.
+
 ## Progressive enhancement
 
 Het doel van de website is het invullen van de enquete. De core functionaliteit is dus dat de gebruiker zonder problemen de enquete kan invullen. 
@@ -13,8 +29,27 @@ Extra functionaliteit is:
 
 ![IMG_8063](https://user-images.githubusercontent.com/70572501/162169589-9009d6eb-63e9-4e45-9eb7-9cfcae213b06.JPG)
 
+### De 3 lagen
 
+**HTML**
+(CSS disabled)
 
+_Functional_
+
+De core functionaliteit werkt. De gebruiker kan een formulier invullen.
+
+**HTML + CSS**
+(Javascript disabled)
+
+_Usable_
+
+Een stuk meer gebruiksvriendelijk. Er wordt alleen niet gebruik gemaakt van localStorage en als required niet ondersteund word word er geen validatie check gedaan.
+
+**HTML + CSS + Javascript**
+
+_Enhanced_
+
+De volledige experience. Er zit een validatie check en localstorage bij.
 
 ## Prototype testing (testverslag)
 Ik heb als device een IOS gekregen. Ik heb getest op een oude iPod touch. Hierbij werkte de Flexbox soms niet lekker en required werkte niet. Ook werkte de min max values niet. Dit ga ik proberen te fixen.
