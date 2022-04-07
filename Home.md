@@ -9,6 +9,11 @@ Het doel van de website is het invullen van de enquete. De core functionaliteit 
 Extra functionaliteit is:
 
 * Als ik de enquete niet afkrijg, wil ik later weer verder gaan met waar ik ben gebleven.
+* De gebruiker moet op de hoogte gebracht worden wanneer er een input niet ingevuld is.
+
+![IMG_8063](https://user-images.githubusercontent.com/70572501/162169589-9009d6eb-63e9-4e45-9eb7-9cfcae213b06.JPG)
+
+
 
 
 ## Prototype testing
@@ -29,4 +34,8 @@ Bron: https://stackoverflow.com/questions/23261301/required-attribute-not-work-i
 De volgende stap bij Progressive enhancement was het opslaan van ingevulde inputvelden bij een refresh of reload.
 
 Bron: https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstorage/
+
+###  feature detection
+
+@supports werkt niet op IOS safari dus heb ik er geen gebruik van gemaakt.
 
